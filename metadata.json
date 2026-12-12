@@ -1,0 +1,6 @@
+{
+  "name": "ClearDoc AI PDF Pro",
+  "description": "Mobile-first AI document scanner, PDF studio, 3-language OCR & translator, and voice-to-PDF workspace for English, Bengali, and Hindi.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
