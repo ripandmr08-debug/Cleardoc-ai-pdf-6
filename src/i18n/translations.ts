@@ -627,11 +627,26 @@ export interface TranslationDict {
     invalidPdfError: string;
     fileUnavailable: string;
     mergedToast: string;
+    undo: string;
+    redo: string;
     tools: {
+      editText: string;
       text: string;
       draw: string;
       pages: string;
       merge: string;
+    };
+    editTextPanel: {
+      selectMode: string;
+      whiteoutBox: string;
+      whiteoutBrush: string;
+      selectHint: string;
+      selectEmptyHint: string;
+      whiteoutBoxHint: string;
+      whiteoutBrushHint: string;
+      cutEraseBtn: string;
+      editReplaceBtn: string;
+      brushSize: string;
     };
     textPanel: {
       hint: string;
@@ -641,6 +656,15 @@ export interface TranslationDict {
       color: string;
       deleteSelected: string;
       dragHint: string;
+      weight: string;
+      normal: string;
+      bold: string;
+      fontStyle: string;
+      sans: string;
+      serif: string;
+      mono: string;
+      bgFill: string;
+      bgNone: string;
     };
     drawPanel: {
       hint: string;
@@ -1368,20 +1392,44 @@ export const translations: Record<AppLanguage, TranslationDict> = {
       invalidPdfError: 'Please select a valid .pdf file.',
       fileUnavailable: 'This older PDF entry is not cached locally. Please choose the file from your device.',
       mergedToast: 'PDF pages appended to editor.',
+      undo: 'Undo',
+      redo: 'Redo',
       tools: {
+        editText: 'Edit / Cut Text',
         text: 'Add Text',
-        draw: 'Signature / Draw',
-        pages: 'Manage Pages',
+        draw: 'Sign / Draw',
+        pages: 'Pages',
         merge: 'Merge PDF',
       },
+      editTextPanel: {
+        selectMode: 'Select Text',
+        whiteoutBox: 'Whiteout Box',
+        whiteoutBrush: 'Eraser Brush',
+        selectHint: 'Tap a word or drag across text to cut or replace it.',
+        selectEmptyHint: 'Scanned page — drag with Whiteout Box or Eraser Brush to erase cleanly.',
+        whiteoutBoxHint: 'Drag a box over any word or mark to erase it cleanly.',
+        whiteoutBrushHint: 'Brush over any area to erase it with the matching page color.',
+        cutEraseBtn: 'Cut / Erase',
+        editReplaceBtn: 'Edit / Replace',
+        brushSize: 'Size',
+      },
       textPanel: {
-        hint: 'Tap anywhere on the page to place text, or tap Add Text.',
+        hint: 'Tap anywhere on the page to place text, or tap Add Text Box.',
         addBtn: 'Add Text Box',
         placeholder: 'Type text to place on PDF…',
         fontSize: 'Size',
         color: 'Color',
-        deleteSelected: 'Delete Text',
-        dragHint: 'Drag text box on the page to reposition',
+        deleteSelected: 'Delete Box',
+        dragHint: 'Drag box to move · Drag corners to resize',
+        weight: 'Weight',
+        normal: 'Normal',
+        bold: 'Bold',
+        fontStyle: 'Font',
+        sans: 'Sans',
+        serif: 'Serif',
+        mono: 'Mono',
+        bgFill: 'Fill',
+        bgNone: 'None',
       },
       drawPanel: {
         hint: 'Draw your signature or notes directly on the page below.',
@@ -2108,20 +2156,44 @@ export const translations: Record<AppLanguage, TranslationDict> = {
       invalidPdfError: 'অনুগ্রহ করে একটি সঠিক .pdf ফাইল বেছে নিন।',
       fileUnavailable: 'এই পুরোনো PDF লোকালি সংরক্ষিত নেই। অনুগ্রহ করে ডিভাইস থেকে ফাইলটি বাছুন।',
       mergedToast: 'নতুন PDF পেজগুলো যুক্ত হয়েছে।',
+      undo: 'আনডু',
+      redo: 'রিডু',
       tools: {
+        editText: 'টেক্সট এডিট',
         text: 'টেক্সট যোগ',
         draw: 'সই / আঁকা',
-        pages: 'পেজ ম্যানেজ',
+        pages: 'পেজ',
         merge: 'মার্জ PDF',
       },
+      editTextPanel: {
+        selectMode: 'টেক্সট বাছুন',
+        whiteoutBox: 'হোয়াইটআউট বক্স',
+        whiteoutBrush: 'ইরেজার ব্রাশ',
+        selectHint: 'যেকোনো শব্দে ট্যাপ বা টেনে সিলেক্ট করে মুছুন বা বদলান।',
+        selectEmptyHint: 'স্ক্যান করা পেজ — মুছতে হোয়াইটআউট বক্স বা ইরেজার ব্রাশ ব্যবহার করুন।',
+        whiteoutBoxHint: 'যেকোনো শব্দের ওপর বক্স টেনে পরিষ্কারভাবে মুছে দিন।',
+        whiteoutBrushHint: 'যেকোনো অংশের ওপর ব্রাশ টেনে পেজের রঙের সাথে মিশিয়ে মুছুন।',
+        cutEraseBtn: 'কাট / মুছুন',
+        editReplaceBtn: 'এডিট / বদলান',
+        brushSize: 'সাইজ',
+      },
       textPanel: {
-        hint: 'পেজের যেকোনো জায়গায় ট্যাপ করে টেক্সট বসান বা টেক্সট যোগ চাপুন।',
+        hint: 'পেজের যেকোনো জায়গায় ট্যাপ করে টেক্সট বসান বা টেক্সট বক্স যোগ চাপুন।',
         addBtn: 'টেক্সট বক্স যোগ',
         placeholder: 'PDF-এ বসানোর লেখা লিখুন…',
         fontSize: 'সাইজ',
         color: 'রঙ',
-        deleteSelected: 'টেক্সট মুছুন',
-        dragHint: 'অবস্থান বদলাতে টেক্সট বক্স টেনে সরান',
+        deleteSelected: 'বক্স মুছুন',
+        dragHint: 'সরাতে টেনে নিন · সাইজ বদলাতে কোণা টানুন',
+        weight: 'ওজন',
+        normal: 'স্বাভাবিক',
+        bold: 'বোল্ড',
+        fontStyle: 'ফন্ট',
+        sans: 'Sans',
+        serif: 'Serif',
+        mono: 'Mono',
+        bgFill: 'ব্যাকগ্রাউন্ড',
+        bgNone: 'নেই',
       },
       drawPanel: {
         hint: 'নিচের পেজের ওপর আঙুল বা মাউস দিয়ে সই বা দাগ আঁকুন।',
@@ -2848,11 +2920,26 @@ export const translations: Record<AppLanguage, TranslationDict> = {
       invalidPdfError: 'कृपया एक मान्य .pdf फ़ाइल चुनें।',
       fileUnavailable: 'यह पुरानी PDF एंट्री लोकल कैश में नहीं है। कृपया डिवाइस से फ़ाइल चुनें।',
       mergedToast: 'नए PDF पेज एडिटर में जुड़ गए।',
+      undo: 'अनडू',
+      redo: 'रीडू',
       tools: {
+        editText: 'एडिट / कट',
         text: 'टेक्स्ट जोड़ें',
         draw: 'साइन / ड्रॉ',
-        pages: 'पेज मैनेज',
+        pages: 'पेज',
         merge: 'मर्ज PDF',
+      },
+      editTextPanel: {
+        selectMode: 'टेक्स्ट चुनें',
+        whiteoutBox: 'व्हाइटआउट बॉक्स',
+        whiteoutBrush: 'इरेज़र ब्रश',
+        selectHint: 'किसी भी शब्द पर टैप करें या खींचकर चुनें और हटाएँ या बदलें।',
+        selectEmptyHint: 'स्कैन पेज — मिटाने के लिए व्हाइटआउट बॉक्स या इरेज़र ब्रश उपयोग करें।',
+        whiteoutBoxHint: 'किसी शब्द या निशान पर बॉक्स खींचकर उसे साफ़ मिटाएँ।',
+        whiteoutBrushHint: 'पेज के रंग से मिलाकर मिटाने के लिए ब्रश फेरें।',
+        cutEraseBtn: 'कट / मिटाएँ',
+        editReplaceBtn: 'एडिट / बदलें',
+        brushSize: 'साइज़',
       },
       textPanel: {
         hint: 'पेज पर कहीं भी टैप करके टेक्स्ट रखें या टेक्स्ट बॉक्स जोड़ें।',
@@ -2860,8 +2947,17 @@ export const translations: Record<AppLanguage, TranslationDict> = {
         placeholder: 'PDF पर रखने के लिए टेक्स्ट लिखें…',
         fontSize: 'साइज़',
         color: 'रंग',
-        deleteSelected: 'टेक्स्ट हटाएँ',
-        dragHint: 'जगह बदलने के लिए टेक्स्ट बॉक्स को खींचें',
+        deleteSelected: 'बॉक्स हटाएँ',
+        dragHint: 'खिसकाने के लिए खींचें · आकार के लिए कोने खींचें',
+        weight: 'मोटाई',
+        normal: 'सामान्य',
+        bold: 'बोल्ड',
+        fontStyle: 'फ़ॉन्ट',
+        sans: 'Sans',
+        serif: 'Serif',
+        mono: 'Mono',
+        bgFill: 'बैकग्राउंड',
+        bgNone: 'कोई नहीं',
       },
       drawPanel: {
         hint: 'नीचे पेज पर सीधे अपना हस्ताक्षर या नोट्स ड्रॉ करें।',
